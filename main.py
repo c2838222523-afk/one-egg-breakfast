@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Fry one egg in chili crisp until the whites lace and spoon the hot oil over the jammy yolk: crunch, heat and sauce from one spoon."
+ENTRY = "Fry one egg in chili crisp until the whites lace, then spoon the hot oil over a jammy yolk: crunch, heat and sauce from one spoon — luxury, no extra pan."
 
 
 def main() -> None:
