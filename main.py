@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Soft bread, crispy-edged egg, sweet lettuce, smoky bacon, crispy-edged egg, soft bread."
+ENTRY = "Soft bread + crispy-edged fried egg + sweet lettuce + smoky bacon + crispy-edged fried egg + soft bread = one egg luxury breakfast"
 
 
 def main() -> None:
